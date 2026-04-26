@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Muskaan - Shop</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@300;400;600;700&amp;family=Public+Sans:wght@300;400;600&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Theme Config -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-fixed-dim": "#e4c285",
+                    "on-secondary-container": "#b5b5b5",
+                    "on-tertiary-fixed": "#1c1c18",
+                    "inverse-on-surface": "#313030",
+                    "tertiary-fixed-dim": "#c9c6c1",
+                    "primary-fixed": "#ffdea4",
+                    "primary": "#e6c487",
+                    "surface-container-high": "#2a2a2a",
+                    "on-background": "#e5e2e1",
+                    "surface-bright": "#393939",
+                    "on-surface-variant": "#d0c5b5",
+                    "on-surface": "#e5e2e1",
+                    "tertiary-fixed": "#e5e2dc",
+                    "surface-tint": "#e4c285",
+                    "surface-container-low": "#1c1b1b",
+                    "secondary": "#c6c6c6",
+                    "background": "#131313",
+                    "on-error": "#690005",
+                    "surface-container": "#20201f",
+                    "on-primary-fixed": "#261900",
+                    "surface-container-highest": "#353535",
+                    "on-secondary-fixed": "#1b1b1b",
+                    "on-tertiary-fixed-variant": "#474743",
+                    "on-error-container": "#ffdad6",
+                    "error-container": "#93000a",
+                    "on-tertiary-container": "#41413d",
+                    "on-tertiary": "#31312d",
+                    "on-primary-fixed-variant": "#5a4312",
+                    "primary-container": "#c9a96e",
+                    "error": "#ffb4ab",
+                    "surface-container-lowest": "#0e0e0e",
+                    "on-primary-container": "#543d0c",
+                    "inverse-primary": "#745a27",
+                    "outline-variant": "#4d463a",
+                    "inverse-surface": "#e5e2e1",
+                    "tertiary-container": "#afada8",
+                    "outline": "#998f81",
+                    "on-secondary": "#303030",
+                    "surface-dim": "#131313",
+                    "secondary-fixed-dim": "#c6c6c6",
+                    "tertiary": "#cbc8c3",
+                    "secondary-fixed": "#e2e2e2",
+                    "on-secondary-fixed-variant": "#474747",
+                    "secondary-container": "#474747",
+                    "surface": "#131313",
+                    "on-primary": "#412d00",
+                    "surface-variant": "#353535"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "stack-md": "1.5rem",
+                    "stack-lg": "3rem",
+                    "gutter": "1.5rem",
+                    "stack-sm": "0.5rem",
+                    "margin-page": "4rem"
+            },
+            "fontFamily": {
+                    "label-sm": [
+                            "Public Sans"
+                    ],
+                    "headline-xl": [
+                            "Epilogue"
+                    ],
+                    "body-md": [
+                            "Public Sans"
+                    ],
+                    "headline-md": [
+                            "Epilogue"
+                    ],
+                    "body-lg": [
+                            "Public Sans"
+                    ]
+            },
+            "fontSize": {
+                    "label-sm": [
+                            "12px",
+                            {
+                                    "lineHeight": "1",
+                                    "letterSpacing": "0.1em",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "headline-xl": [
+                            "48px",
+                            {
+                                    "lineHeight": "1.2",
+                                    "letterSpacing": "-0.02em",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "body-md": [
+                            "16px",
+                            {
+                                    "lineHeight": "1.6",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "headline-md": [
+                            "32px",
+                            {
+                                    "lineHeight": "1.3",
+                                    "letterSpacing": "0.01em",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "body-lg": [
+                            "18px",
+                            {
+                                    "lineHeight": "1.6",
+                                    "fontWeight": "400"
+                            }
+                    ]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        /* Hide scrollbar for clean filter area */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen flex flex-col font-body-md text-body-md antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar Shared Component -->
+<header class="bg-black/90 dark:bg-black/95 backdrop-blur-md docked full-width top-0 sticky z-50 shadow-[0_10px_30px_-15px_rgba(201,169,110,0.1)] flex justify-between items-center w-full px-8 md:px-16 py-6 border-b border-neutral-800 dark:border-neutral-900">
+<button class="text-amber-500 dark:text-amber-400 hover:text-amber-300 transition-all duration-500 ease-out cursor-pointer active:scale-95">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h1 class="font-['Epilogue'] tracking-[0.2em] uppercase text-sm text-2xl font-light tracking-[0.4em] text-amber-500 dark:text-amber-400">MUSKAAN</h1>
+<button class="text-amber-500 dark:text-amber-400 hover:text-amber-300 transition-all duration-500 ease-out cursor-pointer active:scale-95">
+<span class="material-symbols-outlined">shopping_bag</span>
+</button>
+</header>
+<!-- Main Content -->
+<main class="flex-grow flex flex-col pt-stack-lg">
+<!-- Page Title & Filters -->
+<section class="max-w-7xl mx-auto w-full px-8 md:px-16 mb-stack-lg flex flex-col items-center">
+<h2 class="font-headline-xl text-headline-xl text-on-surface mb-stack-md text-center">Curated Collection</h2>
+<nav class="flex w-full overflow-x-auto no-scrollbar justify-start md:justify-center gap-gutter pb-4">
+<button class="shrink-0 px-6 py-3 rounded-full border border-primary bg-surface-container-high text-primary font-label-sm text-label-sm uppercase tracking-widest transition-colors duration-300">
+                    All
+                </button>
+<button class="shrink-0 px-6 py-3 rounded-full border border-outline-variant bg-transparent text-on-surface-variant hover:border-primary hover:text-primary transition-colors duration-300 font-label-sm text-label-sm uppercase tracking-widest">
+                    Abaya
+                </button>
+<button class="shrink-0 px-6 py-3 rounded-full border border-outline-variant bg-transparent text-on-surface-variant hover:border-primary hover:text-primary transition-colors duration-300 font-label-sm text-label-sm uppercase tracking-widest">
+                    Burkha
+                </button>
+<button class="shrink-0 px-6 py-3 rounded-full border border-outline-variant bg-transparent text-on-surface-variant hover:border-primary hover:text-primary transition-colors duration-300 font-label-sm text-label-sm uppercase tracking-widest">
+                    Hijab
+                </button>
+</nav>
+</section>
+<!-- Product Grid -->
+<section class="max-w-7xl mx-auto w-full px-8 md:px-16 pb-margin-page">
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-gutter gap-y-stack-lg">
+<!-- Product Card 1 -->
+<article class="group flex flex-col gap-stack-sm">
+<div class="relative w-full aspect-[3/4] overflow-hidden rounded-xl bg-surface-container-low shadow-[0_10px_30px_-15px_rgba(0,0,0,0.5)]">
+<img class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105 opacity-80 group-hover:opacity-100 mix-blend-luminosity group-hover:mix-blend-normal" data-alt="Elegant woman wearing a flowing black abaya with subtle gold embroidery, standing in a dimly lit luxurious room with soft spotlighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBj5RNtkImi_1Y5j1sK-ZaIlrksjCH1vB2G2ZQ9nEKVykbBgDGdkSGAYy7L6lJTr13GpxjU6BfzTO42x70ZmZw9FsBq6Yd8QRCqCR6KozrkWaVlAcr5t0MGYL9BraAeiQfTRxKkGaX54hXGqbB5iRWmMEkpkanh2Q9FyTRWZ-vKlNQK978ZRwAvQ8yS0OCpSA9H9_IVaSrnvG4H1jEU4zgLBIZBQFwQnPQqiOfBjX5vO41qVvujiPBuvUH2NR1Po0Vv_68Nx5AjEQ"/>
+<div class="absolute inset-0 shadow-[inset_0_0_60px_rgba(0,0,0,0.8)] pointer-events-none"></div>
+</div>
+<div class="flex flex-col items-center text-center mt-4">
+<h3 class="font-body-lg text-body-lg text-on-surface mb-2">Midnight Onyx Abaya</h3>
+<p class="font-label-sm text-label-sm text-primary tracking-[0.15em] mb-6">BDT 12,500</p>
+<button class="w-full py-4 rounded-lg bg-primary-container text-on-primary-container font-label-sm text-label-sm uppercase tracking-widest hover:bg-primary transition-colors duration-300 shadow-[inset_0_0_10px_rgba(255,255,255,0.1)]">Order Now</button>
+</div>
+</article>
+<!-- Product Card 2 -->
+<article class="group flex flex-col gap-stack-sm">
+<div class="relative w-full aspect-[3/4] overflow-hidden rounded-xl bg-surface-container-low shadow-[0_10px_30px_-15px_rgba(0,0,0,0.5)]">
+<img class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105 opacity-80 group-hover:opacity-100 mix-blend-luminosity group-hover:mix-blend-normal" data-alt="Close-up detail of rich dark velvet fabric draped elegantly, creating deep shadows and subtle highlights in low light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAaT1u40NOwWgfkUJHsTLdsAzhlWT43yuXgvqiB74iC0wkrvVv6m6Z7hzZ4ytzImsKN5puOPsMZaRlGmpyTaVavs4gagxN-zgOtYjnT_7Wyc8aNuGp6xfWDGINIyUqQSIwpUzKek1EmwX09K3JMIfUEVfkrxD9pfe3GMsqtpRCtnTzjFPQdiu3ldTrH_nSWiQ-oHWu-e6_TWxDm7bSlOYKO0xVGi9l2qQMwmmsK9CN0ldG1s05TQZq_IMgDVWZhVZOnEksO1vWSQg"/>
+<div class="absolute inset-0 shadow-[inset_0_0_60px_rgba(0,0,0,0.8)] pointer-events-none"></div>
+</div>
+<div class="flex flex-col items-center text-center mt-4">
+<h3 class="font-body-lg text-body-lg text-on-surface mb-2">Velvet Noir Burkha</h3>
+<p class="font-label-sm text-label-sm text-primary tracking-[0.15em] mb-6">BDT 14,200</p>
+<button class="w-full py-4 rounded-lg bg-primary-container text-on-primary-container font-label-sm text-label-sm uppercase tracking-widest hover:bg-primary transition-colors duration-300 shadow-[inset_0_0_10px_rgba(255,255,255,0.1)]">Order Now</button>
+</div>
+</article>
+<!-- Product Card 3 -->
+<article class="group flex flex-col gap-stack-sm">
+<div class="relative w-full aspect-[3/4] overflow-hidden rounded-xl bg-surface-container-low shadow-[0_10px_30px_-15px_rgba(0,0,0,0.5)]">
+<img class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105 opacity-80 group-hover:opacity-100 mix-blend-luminosity group-hover:mix-blend-normal" data-alt="Minimalist composition of a soft neutral tone chiffon hijab beautifully folded on a dark marble surface, dramatic top-down lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdoEb_ucxJVZkceVGZ8pXQo3T6joIojMrMHabFK31c8Gb2UBXZu6ph6-yH2YbthoJEJUXXGQ5Mf4g0QrQOCzOLJhGbKNXBaKWTcqVkYHZaMCk19A6kfYyC0l0a7ZHu0lQnyMObggJohdRKsu5HHnAliX97u1RDnswf4uyxdrzyFAOguBQnsdth9ESHKi7oiz0D6snaTCMyxqM5EHZdT5VOXvFBoCCRgcmplzKUKDp21_dN3bh9n-rztIiyTtzd-gLiFVHbkoq7Ow"/>
+<div class="absolute inset-0 shadow-[inset_0_0_60px_rgba(0,0,0,0.8)] pointer-events-none"></div>
+</div>
+<div class="flex flex-col items-center text-center mt-4">
+<h3 class="font-body-lg text-body-lg text-on-surface mb-2">Dusk Silk Hijab</h3>
+<p class="font-label-sm text-label-sm text-primary tracking-[0.15em] mb-6">BDT 3,500</p>
+<button class="w-full py-4 rounded-lg bg-primary-container text-on-primary-container font-label-sm text-label-sm uppercase tracking-widest hover:bg-primary transition-colors duration-300 shadow-[inset_0_0_10px_rgba(255,255,255,0.1)]">Order Now</button>
+</div>
+</article>
+<!-- Product Card 4 -->
+<article class="group flex flex-col gap-stack-sm">
+<div class="relative w-full aspect-[3/4] overflow-hidden rounded-xl bg-surface-container-low shadow-[0_10px_30px_-15px_rgba(0,0,0,0.5)]">
+<img class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105 opacity-80 group-hover:opacity-100 mix-blend-luminosity group-hover:mix-blend-normal" data-alt="Model turning gracefully in a deep charcoal modern abaya, capturing movement and the subtle sheen of high-quality fabric against a dark studio background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUmjD5D3j7ic56Pkd95XzrvmLxy7RqOpiDkUtJxjyoNIn5Vbcl_uIISbh7wtZLAt5YLaxDnYcJqwFbD6t2RReCS3EVYZpcHcplzahtXNC1u9-cDc2J_vo0PRDWlFvXi-CXcpXRjClfTqylWZkxjgGVKs8FQDZGTqdC3YRfG04EuIgsrXZitrwzamjidJCSZIf9evPtHCRcoAca--u8KuXywAMQjXqtGwQqcT8sBWiXIpFf2QNEwIxIIMb7wAVbtGi7q1rHSuHERg"/>
+<div class="absolute inset-0 shadow-[inset_0_0_60px_rgba(0,0,0,0.8)] pointer-events-none"></div>
+</div>
+<div class="flex flex-col items-center text-center mt-4">
+<h3 class="font-body-lg text-body-lg text-on-surface mb-2">Charcoal Grace Abaya</h3>
+<p class="font-label-sm text-label-sm text-primary tracking-[0.15em] mb-6">BDT 11,800</p>
+<button class="w-full py-4 rounded-lg bg-primary-container text-on-primary-container font-label-sm text-label-sm uppercase tracking-widest hover:bg-primary transition-colors duration-300 shadow-[inset_0_0_10px_rgba(255,255,255,0.1)]">Order Now</button>
+</div>
+</article>
+</div>
+</section>
+</main>
+<!-- Floating Action Button (WhatsApp) -->
+<a class="fixed bottom-8 right-8 z-[55] flex items-center justify-center w-16 h-16 rounded-full bg-primary-container text-on-primary-container shadow-[0_4px_30px_rgba(201,169,110,0.25)] hover:scale-105 hover:bg-primary transition-all duration-300" href="#">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">chat</span>
+</a>
+<!-- Footer Shared Component -->
+<footer class="bg-black dark:bg-neutral-950 w-full mt-20 border-t border-neutral-900 max-w-7xl mx-auto px-8 md:px-16 py-12 flex flex-col items-center space-y-8">
+<div class="text-xl font-['Epilogue'] tracking-[0.3em] text-amber-500 mb-4">MUSKAAN</div>
+<nav class="flex flex-wrap justify-center gap-6">
+<a class="font-sans text-xs tracking-widest uppercase text-neutral-500 hover:text-amber-500 transition-colors duration-300" href="#">Instagram</a>
+<a class="font-sans text-xs tracking-widest uppercase text-neutral-500 hover:text-amber-500 transition-colors duration-300" href="#">Facebook</a>
+<a class="font-sans text-xs tracking-widest uppercase text-neutral-500 hover:text-amber-500 transition-colors duration-300" href="#">WhatsApp</a>
+<a class="font-sans text-xs tracking-widest uppercase text-neutral-500 hover:text-amber-500 transition-colors duration-300" href="#">Shipping</a>
+<a class="font-sans text-xs tracking-widest uppercase text-neutral-500 hover:text-amber-500 transition-colors duration-300" href="#">Contact</a>
+</nav>
+<p class="font-sans text-xs tracking-widest uppercase text-neutral-500">© 2007-2024 Muskaan Luxury. All rights reserved.</p>
+</footer>
+</body></html>

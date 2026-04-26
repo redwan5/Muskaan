@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Muskaan - Luxury Modest Fashion</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@300;400;600;700&amp;family=Public+Sans:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-fixed-dim": "#e4c285",
+                        "on-secondary-container": "#b5b5b5",
+                        "on-tertiary-fixed": "#1c1c18",
+                        "inverse-on-surface": "#313030",
+                        "tertiary-fixed-dim": "#c9c6c1",
+                        "primary-fixed": "#ffdea4",
+                        "primary": "#e6c487",
+                        "surface-container-high": "#2a2a2a",
+                        "on-background": "#e5e2e1",
+                        "surface-bright": "#393939",
+                        "on-surface-variant": "#d0c5b5",
+                        "on-surface": "#e5e2e1",
+                        "tertiary-fixed": "#e5e2dc",
+                        "surface-tint": "#e4c285",
+                        "surface-container-low": "#1c1b1b",
+                        "secondary": "#c6c6c6",
+                        "background": "#131313",
+                        "on-error": "#690005",
+                        "surface-container": "#20201f",
+                        "on-primary-fixed": "#261900",
+                        "surface-container-highest": "#353535",
+                        "on-secondary-fixed": "#1b1b1b",
+                        "on-tertiary-fixed-variant": "#474743",
+                        "on-error-container": "#ffdad6",
+                        "error-container": "#93000a",
+                        "on-tertiary-container": "#41413d",
+                        "on-tertiary": "#31312d",
+                        "on-primary-fixed-variant": "#5a4312",
+                        "primary-container": "#c9a96e",
+                        "error": "#ffb4ab",
+                        "surface-container-lowest": "#0e0e0e",
+                        "on-primary-container": "#543d0c",
+                        "inverse-primary": "#745a27",
+                        "outline-variant": "#4d463a",
+                        "inverse-surface": "#e5e2e1",
+                        "tertiary-container": "#afada8",
+                        "outline": "#998f81",
+                        "on-secondary": "#303030",
+                        "surface-dim": "#131313",
+                        "secondary-fixed-dim": "#c6c6c6",
+                        "tertiary": "#cbc8c3",
+                        "secondary-fixed": "#e2e2e2",
+                        "on-secondary-fixed-variant": "#474747",
+                        "secondary-container": "#474747",
+                        "surface": "#131313",
+                        "on-primary": "#412d00",
+                        "surface-variant": "#353535"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-md": "1.5rem",
+                        "stack-lg": "3rem",
+                        "gutter": "1.5rem",
+                        "stack-sm": "0.5rem",
+                        "margin-page": "4rem"
+                    },
+                    "fontFamily": {
+                        "label-sm": ["Public Sans"],
+                        "headline-xl": ["Epilogue"],
+                        "body-md": ["Public Sans"],
+                        "headline-md": ["Epilogue"],
+                        "body-lg": ["Public Sans"]
+                    },
+                    "fontSize": {
+                        "label-sm": ["12px", { "lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "600" }],
+                        "headline-xl": ["48px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "headline-md": ["32px", { "lineHeight": "1.3", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen flex flex-col antialiased">
+<!-- TopAppBar -->
+<header class="bg-black/90 dark:bg-black/95 backdrop-blur-md full-width top-0 sticky z-50 border-b border-neutral-800 dark:border-neutral-900 shadow-[0_10px_30px_-15px_rgba(201,169,110,0.1)]">
+<div class="flex justify-between items-center w-full px-8 md:px-16 py-6">
+<div class="flex items-center gap-4 cursor-pointer active:scale-95 transition-transform text-amber-500 dark:text-amber-400">
+<span class="material-symbols-outlined text-amber-500 dark:text-amber-400 hover:text-amber-300 transition-all duration-500 ease-out">menu</span>
+</div>
+<div class="flex items-center justify-center flex-1">
+<h1 class="font-['Epilogue'] tracking-[0.2em] uppercase text-sm text-2xl font-light tracking-[0.4em] text-amber-500 dark:text-amber-400">MUSKAAN</h1>
+</div>
+<div class="flex items-center gap-4 cursor-pointer active:scale-95 transition-transform text-amber-500 dark:text-amber-400">
+<span class="material-symbols-outlined text-amber-500 dark:text-amber-400 hover:text-amber-300 transition-all duration-500 ease-out">shopping_bag</span>
+</div>
+</div>
+<!-- Desktop Nav Links -->
+<nav class="hidden md:flex justify-center items-center gap-8 py-4 border-t border-neutral-800 dark:border-neutral-900">
+<a class="font-label-sm text-label-sm text-amber-500 border-b border-amber-500 pb-1 uppercase hover:text-amber-300 transition-all duration-500 ease-out" href="#">Home</a>
+<a class="font-label-sm text-label-sm text-neutral-400 hover:text-white uppercase hover:text-amber-300 transition-all duration-500 ease-out" href="#">New Arrivals</a>
+<a class="font-label-sm text-label-sm text-neutral-400 hover:text-white uppercase hover:text-amber-300 transition-all duration-500 ease-out" href="#">Collections</a>
+<a class="font-label-sm text-label-sm text-neutral-400 hover:text-white uppercase hover:text-amber-300 transition-all duration-500 ease-out" href="#">Our Story</a>
+</nav>
+</header>
+<main class="flex-grow">
+<!-- Hero Section -->
+<section class="relative h-[707px] flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Elegant model wearing a luxurious black abaya with gold embroidery, standing in soft dramatic studio lighting" class="w-full h-full object-cover object-top opacity-60" data-alt="Elegant model wearing a luxurious black abaya with gold embroidery, standing in soft dramatic studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAIUjy0GB2OFy130IpAn-feFdOL8FWLuW5UwrH47HnjxZYfRWj5KwzkoNW1wJvvzUVgcEpLDhO9p5t2yx3m8Kev4osJRTtG7Lgq1kq1-PlaB5k916dvoTfJjBwsyn9sTJMxX9NVLhneB0XrJPOXjCT8Tkk0CFC-P1F7XQizVNvcqWd-A7fcXUY9zic0nqirKUIL1dLCPuzOLHhH5gZ1t5jBjVU400oh2NHK9WmZ_9u6OxKx3_t92yNIjR0vcCI6Hhbr8qL-Lexf1w"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/50 to-transparent"></div>
+</div>
+<div class="relative z-10 text-center flex flex-col items-center px-4 max-w-4xl mx-auto space-y-stack-md">
+<h2 class="font-headline-xl text-headline-xl text-on-background">Elegant Modest Wear</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">Premium Burkha &amp; Abaya Collection</p>
+<button class="mt-stack-md bg-primary-container text-on-primary-container font-label-sm text-label-sm uppercase px-12 py-4 rounded-DEFAULT tracking-widest hover:bg-primary-fixed transition-colors shadow-[inset_0_0_10px_rgba(255,255,255,0.2)]">Shop Now</button>
+</div>
+</section>
+<!-- Categories Bento Grid -->
+<section class="py-margin-page px-8 md:px-16 max-w-7xl mx-auto">
+<div class="text-center mb-stack-lg">
+<h3 class="font-headline-md text-headline-md text-primary mb-2">Collections</h3>
+<div class="w-12 h-px bg-primary mx-auto"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter auto-rows-[300px]">
+<div class="relative rounded-lg overflow-hidden md:col-span-2 group">
+<img alt="Woman in an elegant everyday abaya, walking through a modern sunlit minimalist courtyard" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-80" data-alt="Woman in an elegant everyday abaya, walking through a modern sunlit minimalist courtyard" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkbyP-izAnzUWxwrMjykuq6vb2j87NzgvNBgcfK2VV03R30K_L9fehJW1GKF1A4vfcblMgyaWKLstqg9Y2tCJyLP_rntwDmk0zZYDPTnQErIdJEnm9aXHNbbzm1B_grIpPyg4pHoxrAgJpaXX1fb55DG9vuZeyAferbCJYBXivb6onLHLWhaThJXjrPfjzQldnmleCEm76-9Jd4r_48HEBeejZrAhgMz_sI8bbsURji2qgqd27aC5BA2QGuRMuYnbCP_XEFPrv9Q"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+<div class="absolute bottom-8 left-8">
+<h4 class="font-headline-md text-headline-md text-on-background mb-2">Everyday Abaya</h4>
+<a class="font-label-sm text-label-sm text-primary uppercase flex items-center gap-2 hover:text-primary-fixed" href="#">Explore <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+</div>
+</div>
+<div class="relative rounded-lg overflow-hidden group">
+<img alt="Detail shot of a premium burkha with intricate gold beadwork against a dark backdrop" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-80" data-alt="Detail shot of a premium burkha with intricate gold beadwork against a dark backdrop" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQw9Z2yeZrUrsflm6eADlUhAeKL_O8-w9g4O7TNKTvXU3DLtL0EksdUx1f8GWn5ucbCO3jKD8yuf5AyKVTFkp9kCrmUch9WuCe4CENFEIarwXtv7BQGORUczSlAjpvftRWJ7CctxzUVOFSxRm5-TbarTGRQgTGx_351gBmPoW2am-oMjsW23qACzWT2TXYvJBfA8WHO2J1bTdEIB3Y7Uo_QxWu2q5TSzXWQOZ2ObC6sacFqtiCtNsY1sA5_krO54aes0kdmLCQbA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+<div class="absolute bottom-8 left-8">
+<h4 class="font-headline-md text-headline-md text-on-background mb-2">Burkha</h4>
+<a class="font-label-sm text-label-sm text-primary uppercase flex items-center gap-2 hover:text-primary-fixed" href="#">Explore <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+</div>
+</div>
+<div class="relative rounded-lg overflow-hidden group">
+<img alt="Close up of luxurious silk hijab draped beautifully with soft lighting" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-80" data-alt="Close up of luxurious silk hijab draped beautifully with soft lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1I7Jd5z_idQQBcngEt-wq6UWjdUkk-23CKtYMGcCzhGB7cTz05kCek2tT2yQ3snV0ouYvH1tg93mDheG6Lo6Gs8eHMcGHrWygmHRHsADADgnMHBWM7-QXs7oDXPYdU9xoo9dTHMmf4nlq7EBt23Q2OjmSSE1NoFSw42GqncxaqJfmPIUpbKRZmcBNifbMHRQY8Shiw1SKa22bsry8WwpuhOG6sQHX4teRwkbJpNSjYgerScohVK9AE3AWwA8atXJSwmSmdkBIFw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+<div class="absolute bottom-8 left-8">
+<h4 class="font-headline-md text-headline-md text-on-background mb-2">Hijab</h4>
+<a class="font-label-sm text-label-sm text-primary uppercase flex items-center gap-2 hover:text-primary-fixed" href="#">Explore <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+</div>
+</div>
+<div class="relative rounded-lg overflow-hidden md:col-span-2 group">
+<img alt="Stunning evening party abaya with sequin details in a moody elegant ballroom setting" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-80" data-alt="Stunning evening party abaya with sequin details in a moody elegant ballroom setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzYoU0RiV5Ae43Z6ALswpmgHOGNuGsrIwKisCNLX3qgbMc5pNSKIVjeU0pDfC8q--igUPJP3kJlPSnv7HootKICI5a8pGbJgf2y9JoCM4HEmpslI97pWhnj0vInWu5jpyAPcau5LD4QOsIaBXVZVH0CbuA31eGss_2tnbfZmutxE9kOl0H0iXJXGsQtwR3IPkFu_e-qkfSzxEpf7h7gmXYZ5zL5Ow6Un5OHi0gE_1nKgagwsv50nxlmg6tGIrEWKwuyO8c5FYDUQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+<div class="absolute bottom-8 left-8">
+<h4 class="font-headline-md text-headline-md text-on-background mb-2">Party Abaya</h4>
+<a class="font-label-sm text-label-sm text-primary uppercase flex items-center gap-2 hover:text-primary-fixed" href="#">Explore <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Products -->
+<section class="py-margin-page bg-surface-container-low px-8 md:px-16">
+<div class="max-w-7xl mx-auto">
+<div class="flex justify-between items-end mb-stack-lg border-b border-surface-variant pb-4">
+<h3 class="font-headline-md text-headline-md text-primary">Featured Selection</h3>
+<a class="font-label-sm text-label-sm text-on-surface-variant uppercase hover:text-primary transition-colors" href="#">View All</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Product Card 1 -->
+<div class="group flex flex-col bg-surface rounded-lg overflow-hidden shadow-[0_10px_30px_-15px_rgba(201,169,110,0.05)] border border-surface-variant">
+<div class="relative aspect-[3/4] overflow-hidden bg-surface-container">
+<img alt="Black luxury abaya with subtle gold threading on a mannequin against dark grey background" class="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105 opacity-90" data-alt="Black luxury abaya with subtle gold threading on a mannequin against dark grey background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAN5TcTSp3KZd9KtSQDkCkI0mGdlNwTuerMK9pR38KS-agxRtcINnlSk1UEJrRfK6fjDULNyZxuocSTxgbxvvHuFLT3GN6ayqWa6xbKpUdu8veGhJLv9sFYZOF7NcfOmV3ZbSjPwfkdko9E2rGf7GBi8IvRQ2oOJEV1TVaBbQsb9TxL6HxYJqZQOfue3vX2FDNXFCF_e362dL9Ds_ezUERQrxza2cQk3gBiHXcJEZDmdWaIPoZSIhqMl4lk9Z_-DnCCa0DGKgnDA"/>
+</div>
+<div class="p-6 flex flex-col flex-grow text-center">
+<h4 class="font-body-md text-body-md text-on-background mb-1">Midnight Noir Abaya</h4>
+<p class="font-label-sm text-label-sm text-primary mb-4">BDT 8,500</p>
+<button class="mt-auto w-full py-3 border border-primary text-primary font-label-sm text-label-sm uppercase rounded-DEFAULT hover:bg-primary/10 transition-colors">Order Now</button>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="group flex flex-col bg-surface rounded-lg overflow-hidden shadow-[0_10px_30px_-15px_rgba(201,169,110,0.05)] border border-surface-variant">
+<div class="relative aspect-[3/4] overflow-hidden bg-surface-container">
+<img alt="Minimalist beige everyday abaya softly draped on a hanger" class="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105 opacity-90" data-alt="Minimalist beige everyday abaya softly draped on a hanger" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBw7SNH5xpzYMqp3Lvp5ZqEqTv_ucj-NtRSW2Gq3aueYjZ2SbjZSLfb4EfaPqflme1_uZFRu94r-6_lNU1R2-ExY5Sy7ymU-UMl9Djs8i7d6-IfZO_DpnFLKJr9uPGVJNyyL4uHarNLbuCyQyl08oJptgFNZgALgVKY_HJz1quAolCB3Sylo_spyo1AkwmqUmApm0hw0RQLAIcAFadu4GCc9ZBGnt844rZi2oiU3tMTKW0SaQ4_XNuPy9K895oQHQhPipF-qRSizw"/>
+</div>
+<div class="p-6 flex flex-col flex-grow text-center">
+<h4 class="font-body-md text-body-md text-on-background mb-1">Sand Dune Flow</h4>
+<p class="font-label-sm text-label-sm text-primary mb-4">BDT 6,200</p>
+<button class="mt-auto w-full py-3 border border-primary text-primary font-label-sm text-label-sm uppercase rounded-DEFAULT hover:bg-primary/10 transition-colors">Order Now</button>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="group flex flex-col bg-surface rounded-lg overflow-hidden shadow-[0_10px_30px_-15px_rgba(201,169,110,0.05)] border border-surface-variant">
+<div class="relative aspect-[3/4] overflow-hidden bg-surface-container">
+<img alt="Deep emerald green party abaya with crystal embellishments" class="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105 opacity-90" data-alt="Deep emerald green party abaya with crystal embellishments" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMefzpx6IdN-dTrvfYHH1Jr2VfAsLS0uGHf2Leplm8_23lJccCX0Q-ukjLq75m-3pEaYhAXEUPxpGgDDegSmNGzS_q20NqJkVtja8fhk334WtWiJDFFyiseSSLeeLyU7BGTBCzvoqSDLWk-qGXFtcZ1F3a4a8p-DqfA5qrFtSlUdCjS6rtZ_7hxFrOF4M0vBG2gbm4UO6sYzwp9dBwiiVUVp-vYTqLR-dGa6qk6yp0_WlIcKAAe6CnFMmk5oiwhTD8iaxDh5p3tQ"/>
+</div>
+<div class="p-6 flex flex-col flex-grow text-center">
+<h4 class="font-body-md text-body-md text-on-background mb-1">Emerald Radiance</h4>
+<p class="font-label-sm text-label-sm text-primary mb-4">BDT 12,000</p>
+<button class="mt-auto w-full py-3 border border-primary text-primary font-label-sm text-label-sm uppercase rounded-DEFAULT hover:bg-primary/10 transition-colors">Order Now</button>
+</div>
+</div>
+<!-- Product Card 4 -->
+<div class="group flex flex-col bg-surface rounded-lg overflow-hidden shadow-[0_10px_30px_-15px_rgba(201,169,110,0.05)] border border-surface-variant">
+<div class="relative aspect-[3/4] overflow-hidden bg-surface-container">
+<img alt="Premium silk chiffon hijab in a soft champagne color folded neatly" class="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105 opacity-90" data-alt="Premium silk chiffon hijab in a soft champagne color folded neatly" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCoPkt-KK-Ks8ckgq7fKcj6zSRbFvHTQtIIZKTUzICBjAXUTwdIUfQhswfXU16wlamIepQuAbe3qyI9lh_dbWKQ13dlW_elDQ2ZI-o9eu4jHnakbLhhGmeX2xx200M27ryO7gpAf_nJVEcrTKkmMaFE5YbPtgIVqhDTDZVqrNIlkisNncP9n6ldTr1CwYHcY5GmJDFRa_x2XCVQkLqkO7jELvuCyxYBOvlQd2-QsVZ1Kr40y3AhvjFzKcPDWz8aXdbrXx6Y8gxohA"/>
+</div>
+<div class="p-6 flex flex-col flex-grow text-center">
+<h4 class="font-body-md text-body-md text-on-background mb-1">Champagne Silk Hijab</h4>
+<p class="font-label-sm text-label-sm text-primary mb-4">BDT 2,500</p>
+<button class="mt-auto w-full py-3 border border-primary text-primary font-label-sm text-label-sm uppercase rounded-DEFAULT hover:bg-primary/10 transition-colors">Order Now</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- About / Story -->
+<section class="py-margin-page px-8 md:px-16 max-w-4xl mx-auto text-center space-y-stack-md">
+<span class="material-symbols-outlined text-primary text-4xl mb-4">auto_awesome</span>
+<h3 class="font-headline-xl text-headline-xl text-on-background">Graceful Opulence</h3>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                Muskaan was born from the desire to merge traditional modesty with uncompromising luxury. Every garment is a testament to meticulous craftsmanship, designed for the modern woman who commands presence through quiet elegance. We believe in the power of the void—where minimal design meets premium textiles to let your true essence shine.
+            </p>
+<div class="pt-4">
+<a class="font-label-sm text-label-sm text-primary uppercase border-b border-primary pb-1 hover:text-primary-fixed transition-colors" href="#">Discover Our Story</a>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-black dark:bg-neutral-950 text-amber-500 dark:text-amber-400 w-full mt-20 border-t border-neutral-900 flat no shadows">
+<div class="max-w-7xl mx-auto px-8 md:px-16 py-12 flex flex-col items-center space-y-8">
+<h2 class="text-xl font-['Epilogue'] tracking-[0.3em] text-amber-500 mb-4">MUSKAAN</h2>
+<div class="flex flex-wrap justify-center gap-6 md:gap-12 w-full">
+<a class="font-sans text-xs tracking-widest uppercase text-neutral-500 hover:text-amber-500 transition-colors duration-300 transition-opacity hover:opacity-80" href="#">Instagram</a>
+<a class="font-sans text-xs tracking-widest uppercase text-neutral-500 hover:text-amber-500 transition-colors duration-300 transition-opacity hover:opacity-80" href="#">Facebook</a>
+<a class="font-sans text-xs tracking-widest uppercase text-neutral-500 hover:text-amber-500 transition-colors duration-300 transition-opacity hover:opacity-80" href="#">WhatsApp</a>
+<a class="font-sans text-xs tracking-widest uppercase text-neutral-500 hover:text-amber-500 transition-colors duration-300 transition-opacity hover:opacity-80" href="#">Shipping</a>
+<a class="font-sans text-xs tracking-widest uppercase text-neutral-500 hover:text-amber-500 transition-colors duration-300 transition-opacity hover:opacity-80" href="#">Contact</a>
+</div>
+<p class="font-sans text-xs tracking-widest uppercase text-neutral-500 mt-8">© 2007-2024 Muskaan Luxury. All rights reserved.</p>
+</div>
+</footer>
+</body></html>
